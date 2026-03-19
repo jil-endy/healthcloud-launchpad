@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 
 const HeroSection = () => {
   return (
-    <section className="relative overflow-hidden min-h-[90vh] flex items-center">
+    <section className="relative overflow-hidden min-h-[80vh] sm:min-h-[90vh] flex items-center pt-20 sm:pt-0">
       {/* Background gradient */}
       <div className="absolute inset-0" style={{ background: "var(--hero-gradient)" }} />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_hsl(196_56%_48%_/_0.3),_transparent_60%)]" />
