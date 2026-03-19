@@ -10,7 +10,7 @@ const HeroSection = () => {
       <div className="absolute inset-0" style={{ background: "var(--hero-gradient)" }} />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_hsl(196_56%_48%_/_0.3),_transparent_60%)]" />
 
-      <div className="container relative z-10 mx-auto px-6 py-20 grid lg:grid-cols-2 gap-12 items-center">
+      <div className="container relative z-10 mx-auto px-4 sm:px-6 py-12 sm:py-20 grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
