@@ -10,7 +10,7 @@ const CTASection = () => {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="container mx-auto max-w-4xl rounded-2xl p-12 sm:p-16 text-center text-primary-foreground relative overflow-hidden"
+        className="container mx-auto max-w-4xl rounded-2xl p-8 sm:p-12 md:p-16 text-center text-primary-foreground relative overflow-hidden"
         style={{ background: "var(--hero-gradient)" }}
       >
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_hsl(162_48%_42%_/_0.3),_transparent_50%)]" />
