@@ -20,7 +20,7 @@ const HeroSection = () => {
           <span className="inline-block px-4 py-1.5 rounded-full bg-primary-foreground/15 text-sm font-medium backdrop-blur-sm mb-6 border border-primary-foreground/20">
             Trusted by the NHS
           </span>
-          <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-6">
+          <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-4 sm:mb-6">
             Your health,
             <br />
             in your hands.
